@@ -12,3 +12,7 @@
 |---|---|
 |ファイル生成 | <ul><li>[ ] OK<li> [ ] NG</ul>|
 |シェル起動| <ul><li>[ ] OK<li> [ ] NG</ul>|
+
+| Checkbox Experiments | [ ] unchecked header  | [x] checked header  |
+| ---------------------|:---------------------:|:-------------------:|
+| checkbox             | [ ] row               | [x] row             |
